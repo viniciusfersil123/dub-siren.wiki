@@ -67,15 +67,33 @@ Este documento descreve a função dos controles físicos e o fluxo de áudio, c
 
 ## 🔊 Fluxo Básico de Áudio (DSP)
 
-O processamento de áudio segue o pipeline abaixo:
+- **[Triggers] ➜ [Envelope (DecayEnvelope)]**  
+  Os botões de trigger disparam o envelope, reiniciando o gate e controlando a amplitude.
 
-- **Envelope (DecayEnvelope):** gera a curva de amplitude (gate disparado pelos Triggers).
-- **LFO (Lfo):** modula a frequência do VCO com profundidade definida por *Depth*.
-- **VCO (Vco):** gera a onda sonora base, cuja afinação depende de *Tune* e modulação.
-- **VCF (Vcf):** filtro passa-baixa controlado por *Sweep*, com comportamento distinto durante o gate.
-- **OutAmp:** aplica o ganho de saída (*Volume*).
+- **[Envelope (DecayEnvelope)] ➜ [OutAmp]**  
+  O envelope gera a curva de amplitude que será aplicada ao sinal antes da saída.
+
+- **[LFO (Rate/Depth)] ➜ [VCO (Oscilador)]**  
+  O LFO modula a frequência do oscilador, criando variações periódicas de pitch.
+
+- **[Tune Knob] ➜ [VCO (Oscilador)]**  
+  Ajusta a afinação base do oscilador com mapeamento exponencial.
+
+- **[VCO (Oscilador)] ➜ [VCF (Filtro)] ➜ [OutAmp]**  
+  O oscilador gera a onda base que passa pelo filtro passa-baixa controlado pelo knob Sweep.
+
+- **[Sweep Knob] ➜ [VCF (Filtro)]**  
+  Varre a frequência de corte do filtro (cutoff) quando um trigger está pressionado.  
+  ➜ Quando **Sweep→Tune** está ativo, o mesmo knob passa a controlar a afinação do VCO em vez do filtro.
+
+- **[OutAmp (Volume)] ➜ [Saída (DAC)]**  
+  O ganho final é aplicado e enviado ao conversor digital-analógico para a saída estéreo.
 
 ---
 
-## 💡 Referência Visual Rápida
-
+### 🔎 Resumo das relações:
+- **Triggers ➜ Envelope ➜ Amplitude**
+- **LFO ➜ VCO (Pitch)**
+- **Tune ➜ VCO (Base Frequency)**
+- **Sweep ➜ Filtro (Cutoff)** ou **Sweep ➜ VCO (Tune, se Sweep→Tune ativo)**
+- **VCO ➜ VCF ➜ OutAmp ➜ Saída**
