@@ -1,7 +1,5 @@
 # 🌐 Referências e Inspirações
 
-Esta página reúne links úteis e inspirações para o desenvolvimento e uso do **[Nome do Instrumento]**, incluindo equipamentos semelhantes, documentação técnica e referências de design.
-
 ---
 
 ## 🎹 Equipamentos Similares
