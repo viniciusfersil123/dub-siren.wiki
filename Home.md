@@ -15,20 +15,21 @@ Nesta Wiki, você encontra:
 ### 🔗 Links rápidos
 ### 🔗 Links Rápidos
 
-- **Repositório do Firmware (Projeto Interno):**  
-  [https://github.com/usuario/projeto-firmware](https://github.com/usuario/projeto-firmware)
+### 🔗 Links Rápidos
 
-- **LibDaisy (Hardware Daisy Seed):**  
+- **Repositório e Wiki do Firmware (Projeto Interno):**  
+  [https://github.com/viniciusfersil123/dub-siren/wiki](https://github.com/viniciusfersil123/dub-siren/wiki)
+
+- **LibDaisy (Biblioteca de Hardware da Daisy Seed):**  
   - [Documentação Online](https://electro-smith.github.io/libDaisy/)  
   - [Repositório no GitHub](https://github.com/electro-smith/libDaisy)
 
 - **DaisySP (Biblioteca de DSP):**  
-  - [Documentação Online](https://lib.daisysp.com/)  
+  - [Documentação Online](https://electro-smith.github.io/DaisySP/index.html)  
   - [Repositório no GitHub](https://github.com/electro-smith/DaisySP)
 
 - **Pinout Daisy Seed:**  
-  [https://electro-smith.github.io/libDaisy/md_doc_2hardware_2seed.html](https://electro-smith.github.io/libDaisy/md_doc_2hardware_2seed.html)
+  [https://daisy.audio/hardware/Seed/#pinout](https://daisy.audio/hardware/Seed/#pinout)
 
----
 
 
