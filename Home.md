@@ -1,8 +1,8 @@
-# 🎛 Projeto: [Nome do Instrumento]
+# 🎛 Dub-siren
 
-Bem-vindo(a) à Wiki oficial do **[Nome do Instrumento]** – um sintetizador/instrumento eletrônico desenvolvido pela nossa equipe.
+Bem-vindo(a) à Wiki oficial do **Dub-siren** -sintetizador desenvolvido pela equipe Menis.
 
-Nesta Wiki, você encontrará:
+Nesta Wiki, você encontra:
 - 🔧 [Arquivos técnicos da placa](./Arquivos-Tecnicos)
 - 📜 [Mini Manual de Uso](./Manual)
 - 🌐 [Links e referências externas](./Referencias)
@@ -11,11 +11,11 @@ Nesta Wiki, você encontrará:
 - 📹 [Vídeos de demonstração](./Videos)
 - 🛠 [Funcionamento interno e arquitetura](./Funcionamento)
 
-> ✨ Objetivo do projeto: Criar um instrumento eletrônico acessível, de alta qualidade sonora e inspirado em clássicos do dub, techno e experimental.
-
 ---
 ### 🔗 Links rápidos
 - [Repositório de Firmware](https://github.com/usuario/projeto-firmware)
-- [Repositório de Hardware](https://github.com/usuario/projeto-hardware)
-- [Documentação DaisySP/ESP32 utilizada](https://lib.daisysp.com/)
+- [Documentação DaisySP](https://lib.daisysp.com/)
+- [Documentação DaisySP](https://lib.daisysp.com/)
+- [Documentação DaisySP](https://lib.daisysp.com/)
+- [Documentação DaisySP](https://lib.daisysp.com/)
 
