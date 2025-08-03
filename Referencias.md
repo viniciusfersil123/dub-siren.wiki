@@ -6,6 +6,8 @@
 Instrumentos e efeitos que serviram como base ou inspiração:
 - **Benidub DS71 Dub Siren** – [Site Oficial](https://benidub.com/products/ds71-dub-siren/)  
   Synth moderno que emula sirene clássica usada em sound systems, referência direta para nosso projeto.
+[Manual do Benidub DS71 (PDF)](https://benidub.com/wp-content/uploads/2022/04/Benidub-DS71-User-manual.pdf)
+
 - **Korg Monotron Delay** – [Korg](https://www.korg.com/monotron-delay/)  
   Pequeno sintetizador com delay analógico embutido, útil como inspiração sonora.
 - **Doepfer A-196 PLL VCO** – [Doepfer](https://doepfer.de/)  
