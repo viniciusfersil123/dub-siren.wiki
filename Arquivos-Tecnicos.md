@@ -1,5 +1,8 @@
 # 🔧 Arquivos Técnicos da Placa
 
+**🚧 EM CONSTRUÇÃO 🚧**
+
+<!--
 Esta página reúne todos os **arquivos e informações técnicas** relacionados à PCB e seus componentes.
 
 ---
@@ -66,3 +69,4 @@ Esta página reúne todos os **arquivos e informações técnicas** relacionados
 ---
 
 > 💡 **Sugestão:** Para modificações DIY, veja nosso [guia de hardware DIY](./Funcionamento#guia-diy).
+-->
