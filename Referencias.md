@@ -1,4 +1,4 @@
-# 🌐 Referências e Inspirações
+# 🎨 Referências e Inspirações de Design
 
 ---
 ## 🎹 Equipamentos Similares
