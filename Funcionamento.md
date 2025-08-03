@@ -9,10 +9,9 @@ Esta página descreve como o **Dub Siren** opera internamente, incluindo o fluxo
 ```mermaid
 graph LR
 A[Botões Trigger] --> B[VCO - Oscilador]
-B --> C[LFO (Modulação)]
-C --> B
 B --> D[Filtro (VCF)]
 D --> E[Envelope de Amplitude]
 E --> F[Saída de Áudio (DAC PCM5102)]
+C[LFO (Modulação)] --> B
 G[Knobs (Rate, Depth, Sweep, Volume)] --> B
 G --> C
