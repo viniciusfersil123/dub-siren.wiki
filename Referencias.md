@@ -13,11 +13,11 @@ Instrumentos e efeitos que serviram como base ou inspiração:
 ---
 
 ## 🎨 Referências de Design
-- **Painéis Frontais e Layouts:**
-  - [ModularGrid – Painéis Eurorack](https://www.modulargrid.net/e/)
-  - [Pinterest – Painéis de sintetizadores](https://www.pinterest.com/search?q=synth%20panel)
-- **Knobs e Estética Vintage:**
-  - [Thonk – Knobs estilo Moog](https://www.thonk.co.uk/knobs/)
-  - [Love My Switches](https://lovemyswitches.com/) – Hardware de áudio DIY
+- **Instrumentos e Estéticas Experimentais:**
+  - [Landscape.fm](https://www.landscape.fm/) – Interfaces musicais alternativas e designs não convencionais.  
+  - [Error Instruments](https://www.errorinstruments.com/) – Instrumentos experimentais e noise devices.  
+    - [Blind Noise Nano](https://www.errorinstruments.com/a-60734219/new-synthe-noise-instruments-for-sale/blind-noise-nano/#description) – Pequeno sintetizador de noise portátil.  
+- **Plataformas Criativas:**
+  - [Monome Norns](https://monome.org/docs/norns/) – Plataforma de áudio programável.
 
 ---
