@@ -40,15 +40,3 @@ Instrumentos e efeitos que serviram como base ou inspiração:
   - [Love My Switches](https://lovemyswitches.com/) – Hardware de áudio DIY
 
 ---
-
-## 🎶 Inspirações Sonoras
-- **King Tubby – "Dub from the Roots"**  
-  Uso clássico de sirenes dub em mixagens.
-- **Scientist – "Rids the World of the Evil Curse of the Vampires"**  
-  Efeitos eletrônicos e dub sirens em sound systems.
-- **Aba Shanti-I Live Sessions** ([Vídeo](https://youtu.be/exemplo))  
-  Demonstração prática de dub sirens em sistemas de som.
-
----
-
-> 🔗 **Veja também:** nossa [página de Design Visual](./Design) para moodboards, estética e ergonomia.
