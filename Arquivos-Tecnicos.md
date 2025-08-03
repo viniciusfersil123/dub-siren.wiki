@@ -12,10 +12,10 @@ Esta página reúne todos os **arquivos e informações técnicas** relacionados
 
 ---
 
-## 🖼️ Fotoprinto e Identificação de Componentes
-- **Imagem com identificação dos componentes na placa (fotoprinto):**
+## 🖼️ Fotoprint e Identificação de Componentes
+- **Imagem com identificação dos componentes na placa (fotoprint):**
   
-  ![Fotoprinto dos componentes](link-imagem-fotoprinto.jpg)
+  ![Fotoprinto dos componentes](link-imagem-fotoprintojpg)
 
 - **Legenda dos principais componentes:**
   1. **U1:** ESP32-WROOM
