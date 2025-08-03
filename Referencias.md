@@ -5,9 +5,11 @@
 Instrumentos e efeitos que serviram como base ou inspiração:
 
 - **Benidub DS71 Dub Siren**  
+  Synth moderno que emula sirene clássica usada em sound systems, referência direta para nosso projeto.
+
   - [🌐 Site Oficial](https://benidub.com/products/ds71-dub-siren/)  
   - [📄 Manual (PDF)](https://benidub.com/wp-content/uploads/2022/04/Benidub-DS71-User-manual.pdf)  
-  Synth moderno que emula sirene clássica usada em sound systems, referência direta para nosso projeto.
+
 
 
 - **Korg Monotron Delay** – [Korg](https://www.korg.com/monotron-delay/)  
