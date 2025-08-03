@@ -1,31 +1,67 @@
 # 📜 Mini Manual de Uso (Interno – Daisy Seed)
 
-Este documento descreve a função de cada controle físico (knobs e botões) e o **fluxo básico de áudio** do Dub Siren, baseado no código-fonte em C++ para Daisy Seed.
+Este documento descreve a função dos controles físicos e o fluxo de áudio, com base no código implementado para Daisy Seed. Serve como referência para designers ao planejar o painel e rotulagem dos controles.
 
 ---
 
 ## 🎚 Controles (Knobs – ADC)
 
-Todos os knobs são lidos via ADC da Daisy Seed e mapeados para parâmetros de DSP.
-
-| Knob        | Pino (Seed) | Função no DSP                                    |
-|-------------|-------------|--------------------------------------------------|
-| **Volume**  | A0 (21)     | Ajusta o nível de saída (OutAmp). Mapeado exponencialmente para controle fino. |
-| **Decay**   | A1 (22)     | Controla o tempo de liberação do envelope AD (DecayEnvelope::ReleaseValue). |
-| **Depth**   | A2 (23)     | Define a profundidade da modulação do LFO aplicada ao VCO. |
-| **Tune**    | A3 (24)     | Ajusta a afinação base do VCO (controle exponencial de frequência). |
-| **Sweep**   | A4 (25)     | Varre a frequência do filtro VCF (ativa apenas enquanto um Trigger está pressionado). |
-| **Rate**    | A5 (26)     | Define a frequência do LFO (RateValue), mapeada exponencialmente entre valores mínimos e máximos. |
+| Knob        | Pino (Seed) | Função DSP                                                                                       |
+|-------------|-------------|-------------------------------------------------------------------------------------------------|
+| **Volume**  | A0 (21)     | Controle de saída (OutAmp). Mapeamento exponencial para ajuste fino de ganho.                  |
+| **Decay**   | A1 (22)     | Tempo de liberação do envelope AD (DecayEnvelope).                                             |
+| **Depth**   | A2 (23)     | Intensidade da modulação do LFO aplicada ao VCO (Pitch).                                       |
+| **Tune**    | A3 (24)     | Afinação base do VCO. Mapeamento exponencial entre **VCO_MIN_FREQ** e **VCO_MAX_FREQ**.        |
+| **Sweep**   | A4 (25)     | Varredura dinâmica do filtro VCF ou afinação (quando Sweep→Tune ativo), com resposta bidirecional. |
+| **Rate**    | A5 (26)     | Velocidade do LFO (0.2Hz a 20Hz), mapeada exponencialmente (fmap).                             |
 
 ---
 
 ## 🔘 Botões (Triggers e Modos)
 
-| Botão          | Pino (Seed) | Função no Código |
-|-----------------|-------------|-----------------|
-| **Trigger 1–4** | D21–D24     | Disparam sons e selecionam a forma de onda ativa do LFO/VCO. |
-| **Bank Select** | D25         | Alterna entre **Banco A** (ondas básicas) e **Banco B** (ondas harmônicas). |
-| **Sweep→Tune**  | D26         | Redireciona o controle de Sweep para afinação do VCO. |
+| Botão            | Pino (Seed) | Função no DSP                                                                                       |
+|-------------------|-------------|-----------------------------------------------------------------------------------------------------|
+| **Trigger 1–4**   | D21–D24     | Disparam o envelope AD e selecionam a forma de onda ativa (indexam o LFO).                        |
+| **Bank Select**   | D25         | Alterna entre Banco A (ondas básicas) e Banco B (ondas harmônicas combinadas).                    |
+| **Sweep→Tune**    | D26         | Redireciona o knob Sweep para controlar a afinação do VCO (em vez do filtro VCF).                 |
+
+---
+
+## 🔊 Lógica do Sweep e Sweep→Tune
+
+### 🔹 **Sweep (padrão – filtro VCF)**
+- Durante **Trigger pressionado:**  
+  O **Sweep** controla diretamente a frequência de corte do filtro (VCF) com curva exponencial suave.  
+  - Posição do knob define **cutoff** entre `VCF_MIN_FREQ` e `VCF_MAX_FREQ`.
+  
+- Após soltar o Trigger:  
+  - O sistema interpreta a posição do knob em relação ao centro (0.5) para decidir a direção de variação:  
+    - **Abaixo de 0.5 → filtro sobe (abre mais agudos).**  
+    - **Acima de 0.5 → filtro desce (fecha mais).**
+  - A **intensidade** depende da distância até as extremidades (0 ou 1) e é suavizada por curva quadrática.
+  - O envelope ADSR influencia a transição, criando movimento dinâmico no cutoff.
+
+### 🔹 **Sweep→Tune (ativado)**
+- Quando **Sweep→Tune** está ativo, o knob **Sweep** altera a **afinação do VCO** após o disparo.  
+  - Comportamento idêntico ao filtro, mas mapeado para **pitch** (VCO).  
+  - Direção baseada no centro do knob:  
+    - **< 0.5:** afinação sobe progressivamente.  
+    - **> 0.5:** afinação desce.  
+  - Intensidade modulada pela distância ao centro e pelo envelope de amplitude.
+
+---
+
+## 🌊 LFO – Bancos e Formas de Onda
+
+| Trigger | **Banco A** (ondas básicas)    | **Banco B** (ondas harmônicas)                  |
+|---------|---------------------------------|-------------------------------------------------|
+| **1**   | Senoide (`sin`)                | `sin` + harmônico `sin(3x)` (mais rico)         |
+| **2**   | Quadrada (`square`)            | `square` + harmônico `square(4x)` (mais "dura") |
+| **3**   | Serra (`saw`)                  | `square` + `saw(4x)` híbrida                    |
+| **4**   | Ramp (`ramp`)                  | `ramp` + harmônico `ramp(2x)` suavizado         |
+
+- **Banco A:** Sons mais puros, simples e diretos.
+- **Banco B:** Combinações harmônicas, resultando em timbres mais ricos e "cheios".
 
 ---
 
