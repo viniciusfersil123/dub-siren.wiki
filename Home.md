@@ -8,7 +8,6 @@ Nesta Wiki, você encontra:
 - 🎨 [Links e referências de design](./Referencias)
 - 🎶 [Músicas e artistas que usam equipamentos similares](./Musicas)
 - 📹 [Vídeos de demonstração](./Videos)
-- 🛠 [Funcionamento interno e arquitetura](./Funcionamento)
 
 ---
 ### 🔗 Links Rápidos
