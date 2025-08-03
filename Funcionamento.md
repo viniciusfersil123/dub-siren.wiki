@@ -7,11 +7,11 @@ Esta página descreve como o **Dub Siren** opera internamente, incluindo o fluxo
 ## 🔧 Diagrama de Blocos – Fluxo de Sinal
 
 ```mermaid
-graph LR
+graph TD
 A[Botões Trigger] --> B[VCO - Oscilador]
 B --> D[Filtro (VCF)]
 D --> E[Envelope de Amplitude]
 E --> F[Saída de Áudio (DAC PCM5102)]
-C[LFO (Modulação)] --> B
-G[Knobs (Rate, Depth, Sweep, Volume)] --> B
+C[LFO - Modulação] --> B
+G[Knobs: Rate, Depth, Sweep, Volume] --> B
 G --> C
