@@ -13,11 +13,10 @@ Instrumentos e efeitos que serviram como base ou inspiração:
 ---
 
 ## 🎨 Referências de Design
-- **Instrumentos e Estéticas Experimentais:**
+
   - [Landscape.fm](https://www.landscape.fm/) – Interfaces musicais alternativas e designs não convencionais.  
   - [Error Instruments](https://www.errorinstruments.com/) – Instrumentos experimentais e noise devices.  
-    - [Blind Noise Nano](https://www.errorinstruments.com/a-60734219/new-synthe-noise-instruments-for-sale/blind-noise-nano/#description) – Pequeno sintetizador de noise portátil.  
-- **Plataformas Criativas:**
+    - [Blind Noise Nano](https://www.errorinstruments.com/a-60734219/new-synthe-noise-instruments-for-sale/blind-noise-nano/#description) – 
   - [Monome Norns](https://monome.org/docs/norns/) – Plataforma de áudio programável.
 
 ---
