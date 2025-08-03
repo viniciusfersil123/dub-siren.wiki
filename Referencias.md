@@ -12,7 +12,7 @@ Instrumentos e efeitos que serviram como base ou inspiração:
 
 ---
 
-## 🎨 Referências de Design
+##  Referências de Design de placas
 
   - [Landscape.fm](https://www.landscape.fm/)
   - [Error Instruments](https://www.errorinstruments.com/) 
