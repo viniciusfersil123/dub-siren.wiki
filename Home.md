@@ -5,9 +5,8 @@ Bem-vindo(a) à Wiki oficial do **Dub-siren** -sintetizador desenvolvido pela eq
 Nesta Wiki, você encontra:
 - 🔧 [Arquivos técnicos da placa](./Arquivos-Tecnicos)
 - 📜 [Mini Manual de Uso](./Manual)
-- 🌐 [Links e referências externas](./Referencias)
+- 🎨 [Links e referências de design](./Referencias)
 - 🎶 [Músicas e artistas que usam equipamentos similares](./Musicas)
-- 🎨 [Referências visuais e de design](./Design)
 - 📹 [Vídeos de demonstração](./Videos)
 - 🛠 [Funcionamento interno e arquitetura](./Funcionamento)
 
