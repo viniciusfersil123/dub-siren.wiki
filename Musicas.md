@@ -1,6 +1,4 @@
-# 🎶 Músicas e Artistas que Inspiraram o Projeto
-
-Estas faixas e performances ajudaram a moldar a sonoridade e o uso do **Dub Siren**.
+# 🎶 Exemplos de Uso
 
 ---
 
