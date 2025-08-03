@@ -14,8 +14,8 @@ Nesta Wiki, você encontra:
 ---
 ### 🔗 Links Rápidos
 
-- **Repositório e Wiki do Firmware (Projeto Interno):**  
-  [https://github.com/viniciusfersil123/dub-siren/wiki](https://github.com/viniciusfersil123/dub-siren/wiki)
+- **Repositório**  
+  [https://github.com/viniciusfersil123/dub-siren/](https://github.com/viniciusfersil123/dub-siren/)
 
 - **LibDaisy (Biblioteca de Hardware da Daisy Seed):**  
   - [Documentação Online](https://electro-smith.github.io/libDaisy/)  
