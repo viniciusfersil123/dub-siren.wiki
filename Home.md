@@ -12,9 +12,6 @@ Nesta Wiki, você encontra:
 - 🛠 [Funcionamento interno e arquitetura](./Funcionamento)
 
 ---
-### 🔗 Links rápidos
-### 🔗 Links Rápidos
-
 ### 🔗 Links Rápidos
 
 - **Repositório e Wiki do Firmware (Projeto Interno):**  
