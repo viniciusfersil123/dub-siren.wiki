@@ -1,3 +1,3 @@
 # 📹 Vídeos de Demonstração
 
-**Em construção**
+[Tutorial de uso no YouTube (em inglês) ](https://youtu.be/qwFTcHyrkE4)
