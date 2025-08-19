@@ -61,11 +61,19 @@ Esta página reúne inspirações estéticas para o **Dub Siren**, incluindo pai
 
 ## 🛠 Outros Exemplos Inspiradores
 
-![Benidub DS71 Dub Siren](https://example.com/image9.jpg)  
-*Referência direta para sirenes dub.*  
+- Benidub DS71 Dub Siren
+    
+    <img src="https://www.perfectcircuit.com/media/catalog/product/cache/4d5c1496e5eeb4399ff285086d2de258/b/e/benidub_ds71-dubsiren_01.jpg" alt="Benidub DS71 Dub Siren" width="500"/>  
+    
+    *Referência direta para sirenes dub.*
 
-![Korg Monotron Delay](https://example.com/image10.jpg)  
-*Interface minimalista e compacta.*  
+- Korg Monotron Delay
 
-![Painel custom de sintetizador DIY](https://example.com/image11.jpg)  
-*Design feito em corte CNC e serigrafia simples.*
+    <img src="https://http2.mlstatic.com/D_Q_NP_819891-MLU73371056400_122023-O.webp" alt="Korg Monotron Delay" width="500"/>  
+
+    *Interface minimalista e compacta.*
+
+- Painel custom de sintetizador
+
+    ![Painel custom de sintetizador DIY](https://example.com/image11.jpg)  
+    *Design feito em corte CNC e serigrafia simples.*
